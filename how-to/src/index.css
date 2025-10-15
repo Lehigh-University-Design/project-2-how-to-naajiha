@@ -1,0 +1,38 @@
+h1 {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    background-color: transparent;
+    margin: 1em;
+    font-size: 16px;
+    color: black;
+  }
+
+a{
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    background-color: transparent;
+    margin: 1em;
+    font-size: 16px;
+    color: black;
+}
+
+.Title{
+    /* Step 1: The Dala (ডালা) */
+    display: absolute;
+    justify-content: space-between;
+    position: relative;
+    left: 5.9%;
+    right: 52.55%;
+    top: 20%;
+    bottom: 94.75%;
+
+    font-family: 'Playfair Display';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 53px;
+
+    color: #000000;
+}

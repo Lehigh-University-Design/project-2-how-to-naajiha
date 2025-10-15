@@ -1,0 +1,38 @@
+body{
+    margin: 0;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    background-image: url('../../assets/bg8.svg');
+    background-size: cover;
+    background-position: top;; /* overlay on texture bg */
+    height: 80px;
+  }
+
+.navLeft {
+display: flex;
+align-items: center;
+gap: 6px;
+font-weight: bold;
+font-size: 1.1rem;
+}
+
+.navRight {
+    display: flex;
+    gap: 1.5em;
+    font-size: 1.1rem;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #79633e;
+    margin: 0;
+}
+
+.background{
+    background-image: url('../../../assets/bg8.svg');
+}
+
