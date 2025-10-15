@@ -1,7 +1,4 @@
 import './index.css';
-import ListGroup from './components/ListGroup';
-import Alert from './components/Alert';
-import Button from './components/Button/Button';
 import Section1 from './components/Section1/Section1';
 import Navbar from './components/Navbar/Navbar';
 import Section2 from './components/Section2/Section2';

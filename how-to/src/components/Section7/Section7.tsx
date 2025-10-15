@@ -1,8 +1,6 @@
 
 import styles from './Section7.module.css';
 import fish1 from '../../assets/IMG_1397 2.PNG';
-import NextButton from '../NextButton/NextButton';
-import { scrollToNextSection } from '../../utils/scrollUtils';
 import '../../index.css';
 
 export function Section7() {
